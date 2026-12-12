@@ -11,41 +11,31 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="top">
-        <h1>Split PDF into pages</h1>
+    <h1>Split PDF</h1>
+    <hr>
+    <p>Split your pdf into images here,</p>
+    <div class="input">
+        <p><h4><input type="file" id="pdfFile" accept=".pdf,application/pdf"><label for="pdfFile" class="choose">Choose PDF</label><p id="fileName">No file selected</p></h4></p>
     </div>
-    <div class="main">
-        <div class="heading">
-            <h2>Split your PDF</h2>
-            <p>Turn one PDF file into seperate pages.</p>
-        </div>
-        <div class="upload">
-        <div class="icon">PDF</div>
-            <h3>Choose a PDF file</h3>
-            <p>Select one PDF and we will make a seperate file for every page.</p>
-            <input type="file" id="pdfFile" accept=".pdf,application/pdf">
-            <label for="pdfFile" class="choose">Choose PDF</label>
-            <p id="fileName">No file selected</p>
-        </div>
-        <div class="info">
-            <p id="message">Your pages will appear here after you select a PDF.</p>
-            <button id="splitButton" disabled>Split PDF</button>
-        </div>
-        <div class="result">
-            <h3>Your split pages</h3>
-            <ul id="pageList"></ul>
-            <button id="resetButton">Start again</button>
-        </div>
+    <div class="Split-button">
+        <button id="splitButton">Split it!!!</button>
     </div>
-    <h1>How to use this -</h1>
-    <ul>
-        <li>First click in choose pdf and select your PDF to which you want to split in images.</li>
-        <li>Then click on split pdf button</li>
-        <li>And your pdf are splited into pages.</li>
-        <li>Now clik on download page button and your pages satarted downloading.</li>
-        <li>Now click on starrt again to start again the new spliting pdf process.</li>
-    </ul>
-    <p class="footer">Your files stay on your device.</p>
+    <div class="Resetalltheprocess">
+        <button id="resetButton">Reset all the process</button>
+    </div>
+    <p id="message">Select a PDF file to start.</p>
+    <div class="result">
+        <h3>Your separate pages</h3>
+        <ul id="pageList"></ul>
+    </div>
+    <p><h2>How to use this -</h2></p>
+    <ol>
+        <li>First select file by clicking choose pdf</li>
+        <li>then click split it</li>
+        <li>after that your file is getted splitted</li>
+        <li>Now you can download pages</li>
+        <li>and if you want to reset all the process then just click the button reset all the process</li>
+    </ol>
     <script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
     <script src="script.js"></script>
 </body>
