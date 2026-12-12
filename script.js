@@ -13,7 +13,7 @@ clearPageUrls();
 if (selectedFile) {
 if (selectedFile.type === "application/pdf" || selectedFile.name.toLowerCase().endsWith(".pdf")) {
 fileName.textContent = selectedFile.name;
-message.textContent = "PDF selected. Press Split PDF to seperate its pages.";
+message.textContent = "PDF selected. Click Split it!!!";
 splitButton.disabled = false;
 } else {
 selectedFile = null;
@@ -37,7 +37,7 @@ return;
 splitButton.disabled = true;
 pageList.innerHTML = "";
 clearPageUrls();
-message.textContent = "Splitting your PDF. Please wait...";
+message.textContent = "Splitting your PDF...";
 try {
 const fileBytes = await selectedFile.arrayBuffer();
 const originalPdf = await PDFLib.PDFDocument.load(fileBytes);
@@ -53,17 +53,17 @@ pageUrls.push(url);
 const li = document.createElement("li");
 const pageText = document.createElement("span");
 pageText.textContent = "Page " + (i + 1);
-const downloadLink = document.createElement("a");
-downloadLink.href = url;
-downloadLink.download = "page-" + (i + 1) + ".pdf";
-downloadLink.textContent = "Download page";
+const link = document.createElement("a");
+link.href = url;
+link.download = "page-" + (i + 1) + ".pdf";
+link.textContent = "Download page";
 li.appendChild(pageText);
-li.appendChild(downloadLink);
+li.appendChild(link);
 pageList.appendChild(li);
 }
-message.textContent = "Done! Your PDF has " + totalPages + " page(s). Download them below.";
+message.textContent = "Your PDF has " + totalPages + " pages!";
 } catch (error) {
-message.textContent = "Could not split this PDF. It may be damaged or password protected.";
+message.textContent = "Could not split this PDF.";
 console.log(error);
 } finally {
 splitButton.disabled = selectedFile === null;
@@ -75,6 +75,6 @@ pdfInput.value = "";
 fileName.textContent = "No file selected";
 pageList.innerHTML = "";
 clearPageUrls();
-message.textContent = "Your pages will appear here after you select a PDF.";
+message.textContent = "Select a PDF file to start.";
 splitButton.disabled = true;
 });
