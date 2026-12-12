@@ -8,13 +8,13 @@
 <hr>
 <p><h1>How to use them -</h1></p>
 <hr>
-<ul>
-  <li>First click in choose pdf and select your PDF to which you want to split in images.</li>
-  <li>Then click on split pdf button</li>
-  <li>And your pdf are splited into pages.</li>
-  <li>Now clik on download page button and your pages satarted downloading.</li>
-  <li>Now click on starrt again to start again the new spliting pdf process.</li>
-</ul>
+<ol>
+  <li>First select file by clicking choose pdf</li>
+  <li>then click split it</li>
+  <li>after that your file is getted splitted</li>
+  <li>Now you can download pages</li>
+  <li>and if you want to reset all the process then just click the button reset all the process</li>
+</ol>
 <hr>
 <p><h1>Why you will choose this -</h1></p>
 <hr>
