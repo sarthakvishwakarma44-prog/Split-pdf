@@ -36,7 +36,7 @@
 <hr>
 <p><h1>Screenshots</h1></p>
 <hr>
-<img width="1897" height="865" alt="image" src="https://github.com/user-attachments/assets/b43ff67a-8e80-4655-9bd8-6119f93357b6" />
+<img width="1892" height="900" alt="image" src="https://github.com/user-attachments/assets/191e7322-5b87-4d54-9a30-c152e2762dfa" />
 <hr>
 <p><h1>AI decleration</h1></p>
 <hr>
